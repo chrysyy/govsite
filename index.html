@@ -1,0 +1,130 @@
+<!-- FULL NAME: Chris Emmanuel Butal -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Research Council of the Philippines</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="nav-container">
+            <a href="#" class="govph">GOVPH</a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="#">Home</a>
+
+                <div class="nav-item">
+                    <a href="#">Transparency <span>⌄</span></a>
+                </div>
+
+                <div class="nav-item">
+                    <a href="#">Thrust/Services <span>⌄</span></a>
+                </div>
+
+                <div class="nav-item">
+                    <a href="#">Linkages <span>⌄</span></a>
+                </div>
+
+                <a href="#">NRCP Data Privacy Statement</a>
+
+                <div class="nav-item">
+                    <a href="#">Contact Us <span>⌄</span></a>
+                </div>
+            </nav>
+
+            <div class="nav-tools">
+                <input type="search" placeholder="Search ..." aria-label="Search">
+                <button class="accessibility" aria-label="Accessibility">◉</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="agency-banner">
+        <div class="agency-content">
+            <div class="agency-brand">
+                <img src="images/logos/nrcp-logo.png" alt="NRCP Logo" class="nrcp-logo">
+
+                <div class="agency-text">
+                    <p>Republic of the Philippines</p>
+                    <h1>NATIONAL RESEARCH COUNCIL OF THE PHILIPPINES</h1>
+                    <p>Department of Science and Technology</p>
+                </div>
+            </div>
+
+            <div class="agency-seals" aria-label="Government seals">
+                <img src="images/logos/transparency-seal.png" alt="Transparency Seal">
+                <img src="images/logos/foi-logo.png" alt="Freedom of Information Philippines logo">
+                <img src="images/logos/arta-logo.png" alt="Anti-Red Tape Authority logo">
+            </div>
+        </div>
+    </section>
+
+    <div class="time-section">
+        <div>
+            <strong>Philippine Standard Time:</strong>
+            <span id="philippine-time">Loading time...</span>
+        </div>
+    </div>
+
+    <main>
+        <section class="hero" aria-label="NRCP Events banner">
+            <img src="images/banner/nrcp-banner-reference.jpg"
+                 alt="NRCP Events online platform and calendar of activities"
+                 class="hero-image">
+
+            <button class="hero-control hero-prev" aria-label="Previous banner">‹</button>
+            <button class="hero-control hero-next" aria-label="Next banner">›</button>
+
+            <div class="hero-dots" aria-label="Banner indicators">
+                <span></span>
+                <span class="active"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <strong>National Research Council of the Philippines</strong>
+                <p>Department of Science and Technology</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy</a>
+                <a href="#">Contact Us</a>
+                <a href="#">Sitemap</a>
+            </div>
+        </div>
+        <p class="copyright">© 2026 National Research Council of the Philippines. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function updatePhilippineTime() {
+            const now = new Date();
+
+            const time = new Intl.DateTimeFormat("en-PH", {
+                timeZone: "Asia/Manila",
+                weekday: "long",
+                month: "long",
+                day: "numeric",
+                year: "numeric",
+                hour: "numeric",
+                minute: "2-digit",
+                second: "2-digit",
+                hour12: true
+            }).format(now);
+
+            document.getElementById("philippine-time").textContent = time;
+        }
+
+        updatePhilippineTime();
+        setInterval(updatePhilippineTime, 1000);
+    </script>
+
+</body>
+</html>
